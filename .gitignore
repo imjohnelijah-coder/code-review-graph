@@ -110,3 +110,7 @@ scratch/
 
 # Maintainer-only local agent rules
 CLAUDE.local.md
+
+# graphify local build files
+graphify-out/cache/
+graphify-out/.graphify_root
